@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="720" viewBox="0 0 460 720" role="img" aria-labelledby="title desc">
+  <title id="title">DiaGraphRAG chat proof of concept</title>
+  <desc id="desc">Chat user interface showing a Thai diabetes question, a generated answer, and retrieved sources.</desc>
+  <defs>
+    <style>
+      .bg{fill:#eef3f9}
+      .panel{fill:#ffffff;stroke:#d5dde8}
+      .muted{fill:#607089;font-family:Arial, sans-serif;font-size:13px}
+      .title{fill:#0f172a;font-family:Arial, sans-serif;font-size:14px;font-weight:700}
+      .body{fill:#0f172a;font-family:Arial, sans-serif;font-size:15px}
+      .small{fill:#0f172a;font-family:Arial, sans-serif;font-size:14px}
+      .button{fill:#058366}
+      .user{fill:#030819}
+      .input{fill:#ffffff;stroke:#cbd5e1}
+    </style>
+  </defs>
+  <rect width="460" height="720" class="bg"/>
+  <rect x="10" y="12" width="440" height="706" rx="8" class="panel"/>
+  <rect x="10" y="12" width="440" height="60" rx="8" fill="#ffffff"/>
+  <text x="27" y="40" class="title">DiaRAG Chat</text>
+  <text x="27" y="58" class="muted">Streaming DiaRAG answers from the API</text>
+  <rect x="397" y="25" width="36" height="36" rx="6" fill="#ffffff" stroke="#d5dde8"/>
+  <text x="415" y="49" text-anchor="middle" class="body">X</text>
+
+  <rect x="164" y="78" width="269" height="120" rx="8" class="user"/>
+  <text x="298" y="131" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="15" font-weight="700">FPG HbA1c และ OGTT คืออะไร</text>
+
+  <rect x="27" y="210" width="357" height="436" rx="8" fill="#ffffff" stroke="#d5dde8"/>
+  <text x="45" y="264" class="body">FPG หมายถึง ระดับน้ำตาลในเลือดที่ไม่ค่อยสูง</text>
+  <text x="45" y="288" class="body">(มีระดับอยู่ระหว่าง 70-100 มิลลิกรัมต่อเดซิลิตร)</text>
+  <text x="45" y="312" class="body">HbA1c หมายถึง ระดับน้ำตาลในเลือดเฉลี่ยสะสม</text>
+  <text x="45" y="336" class="body">ของฮอร์โมนอินซูลินในเลือดที่ผ่านมา</text>
+  <text x="45" y="360" class="body">การตรวจสอบโดยใช้เทคนิคการวัด HbA1c</text>
+
+  <text x="45" y="408" class="body">OGTT หมายถึง ระดับน้ำตาลในเลือดหลังอาหารเสริม</text>
+  <text x="45" y="432" class="body">(หลังจากที่ผู้ป่วยกินอาหารเสริมเพื่อเพิ่มระดับ</text>
+  <text x="45" y="456" class="body">น้ำตาลในเลือด)</text>
+
+  <text x="45" y="504" class="body">Sources</text>
+  <text x="45" y="528" class="small">1. kg_communities_step3.json - Community</text>
+  <text x="45" y="552" class="small">Report: การวินิจฉัยและการตรวจทางห้องปฏิบัติการ</text>
+  <text x="45" y="576" class="small">Community ID: C04 Node count: 7 Internal edge</text>
+  <text x="45" y="600" class="small">count: 6 Key entities: FPG - HbA1c - OGTT</text>
+  <text x="45" y="624" class="small">2. Pasted markdown(1).md, p.3, section=...</text>
+
+  <rect x="23" y="682" width="340" height="38" rx="6" class="input"/>
+  <text x="36" y="706" fill="#94a3b8" font-family="Arial, sans-serif" font-size="14">Ask about diabetes, insulin, HbA1c...</text>
+  <rect x="370" y="682" width="66" height="38" rx="7" class="button"/>
+  <text x="403" y="706" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="14" font-weight="700">Send</text>
+</svg>
+

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="540" viewBox="0 0 980 540" role="img" aria-labelledby="title desc">
+  <title id="title">DiaGraphRAG pipeline</title>
+  <desc id="desc">Indexing-time and query-time Graph RAG pipeline adapted from the Local to Global GraphRAG approach.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#111827"/>
+    </marker>
+    <style>
+      .box{fill:#eef0ff;stroke:#111827;stroke-width:2}
+      .query{fill:#def3e7;stroke:#111827;stroke-width:2}
+      .label{font-family:Georgia, 'Times New Roman', serif;font-size:24px;fill:#111827}
+      .small{font-family:Georgia, 'Times New Roman', serif;font-size:20px;fill:#111827}
+      .stage{font-family:Georgia, 'Times New Roman', serif;font-size:21px;font-weight:700;fill:#111827}
+      .italic{font-family:Georgia, 'Times New Roman', serif;font-size:23px;font-style:italic;fill:#111827}
+      .line{stroke:#111827;stroke-width:1.8;fill:none;marker-end:url(#arrow)}
+    </style>
+  </defs>
+
+  <rect x="58" y="38" width="300" height="48" rx="10" class="box"/>
+  <text x="208" y="70" text-anchor="middle" class="label">Source Documents</text>
+
+  <path d="M208 86 L208 145" class="line"/>
+  <text x="220" y="116" class="small">text extraction</text>
+  <text x="220" y="142" class="small">and chunking</text>
+
+  <rect x="58" y="148" width="300" height="48" rx="10" class="box"/>
+  <text x="208" y="180" text-anchor="middle" class="label">Text Chunks</text>
+
+  <path d="M208 196 L208 255" class="line"/>
+  <text x="220" y="226" class="small">domain-tailored</text>
+  <text x="220" y="252" class="small">summarization</text>
+
+  <rect x="58" y="258" width="300" height="48" rx="10" class="box"/>
+  <text x="208" y="290" text-anchor="middle" class="label">Entities &amp; Relationships</text>
+
+  <path d="M208 306 L208 365" class="line"/>
+  <text x="220" y="336" class="small">domain-tailored</text>
+  <text x="220" y="362" class="small">summarization</text>
+
+  <rect x="58" y="368" width="300" height="48" rx="10" class="box"/>
+  <text x="208" y="400" text-anchor="middle" class="label">Knowledge Graph</text>
+
+  <path d="M358 392 L600 392" class="line"/>
+  <text x="444" y="360" class="small">community</text>
+  <text x="448" y="386" class="small">detection</text>
+
+  <rect x="602" y="368" width="300" height="48" rx="10" class="box"/>
+  <text x="752" y="400" text-anchor="middle" class="label">Graph Communities</text>
+
+  <path d="M752 368 L752 309" class="line"/>
+  <text x="764" y="334" class="small">domain-tailored</text>
+  <text x="764" y="360" class="small">summarization</text>
+
+  <rect x="602" y="258" width="300" height="48" rx="10" class="box"/>
+  <text x="752" y="290" text-anchor="middle" class="label">Community Summaries</text>
+
+  <path d="M752 258 L752 199" class="line"/>
+  <text x="764" y="224" class="small">query-focused</text>
+  <text x="764" y="250" class="small">summarization</text>
+
+  <rect x="602" y="148" width="300" height="48" rx="10" class="query"/>
+  <text x="752" y="180" text-anchor="middle" class="label">Community Answers</text>
+
+  <path d="M752 148 L752 89" class="line"/>
+  <text x="764" y="114" class="small">query-focused</text>
+  <text x="764" y="140" class="small">summarization</text>
+
+  <rect x="602" y="38" width="300" height="48" rx="10" class="query"/>
+  <text x="752" y="70" text-anchor="middle" class="label">Global Answer</text>
+
+  <rect x="58" y="474" width="300" height="48" rx="10" class="box"/>
+  <text x="208" y="507" text-anchor="middle" class="italic">Indexing Time</text>
+
+  <text x="490" y="505" text-anchor="middle" class="stage">Pipeline Stage</text>
+
+  <rect x="602" y="474" width="300" height="48" rx="10" class="query"/>
+  <text x="752" y="507" text-anchor="middle" class="italic">Query Time</text>
+</svg>
+

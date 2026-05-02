@@ -1,0 +1,1 @@
+"""DiaRAG FastAPI application package."""
